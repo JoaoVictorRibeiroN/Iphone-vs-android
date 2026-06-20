@@ -216,3 +216,15 @@ main{
     margin-left: 70px;
     font-size: 30px;
 }
+
+footer{
+    background-color: #0d1730;
+    text-align: center;
+    padding: 5px;
+}
+
+footer p{
+    color: #fff;
+    padding: 5px;
+    padding: 3px;
+}
